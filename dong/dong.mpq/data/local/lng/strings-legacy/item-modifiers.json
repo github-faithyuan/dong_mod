@@ -1,0 +1,36 @@
+﻿[
+  {
+    "id": 10063,
+    "Key": "StrSklTabItem10",
+    "enUS": "%+d to Warcries",
+    "zhTW": "%+d 吶喊系技能",
+    "deDE": "%+d zu Kriegsschreien",
+    "esES": "%+d a los gritos de guerra",
+    "frFR": "%+d aux cris de guerre",
+    "itIT": "%+d alle Grida di guerra",
+    "koKR": "함성 %+d",
+    "plPL": "%+d do umiejętności Okrzyków",
+    "esMX": "%+d a los Gritos de guerra",
+    "jaJP": "〈雄叫び〉スキル向上（%+d）",
+    "ptBR": "%+d para Gritos de Guerra",
+    "ruRU": "%+d к боевым кличам",
+    "zhCN": "%+d 呐喊系技能"
+  },
+   {
+    "id": 21221,
+    "Key": "ModStre8q",
+    "enUS": " to Warcry Skills",
+    "zhTW": "吶喊系技能",
+    "deDE": " zu Kriegsschreien",
+    "esES": "a los gritos de guerra",
+    "frFR": " aux comp. de cris de guerre",
+    "itIT": " alle Grida di guerra",
+    "koKR": " 함성 기술 상승",
+    "plPL": " do umiejętności Okrzyków",
+    "esMX": " a los Gritos de guerra",
+    "jaJP": " 〈雄叫び〉スキル +",
+    "ptBR": " para habilidades Grito de Guerra",
+    "ruRU": " к уровню боевых кличей",
+    "zhCN": "呐喊系技能"
+  },
+]

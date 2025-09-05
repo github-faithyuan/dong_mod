@@ -1,0 +1,17 @@
+{
+    // Base (parent) profile.
+    "basedOn": "HD",
+    "HugeFontSize": 70,
+    "ExtraLargeFontSize": 46,
+    "XLargeFontSize": 44,
+    "LargeFontSize": 40,
+    "XMediumLargeFontSize": 38,
+    "MediumLargeFontSize": 36,
+    "XMediumFontSize": 34,
+    "MediumFontSize": 32,
+    "SmallFontSize": 30,
+    "TooltipFontSize": 38,
+    // Join game tweaks.
+    "JoinGamePlayerEntryHeight": 140,
+    "JoinGamePlayerNameHeight": 100,
+}
