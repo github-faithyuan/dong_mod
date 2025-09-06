@@ -31,3 +31,7 @@ hudwarningshd.json dong/dong.mpq/data/global/ui/layouts
 ui_new_weaponswaphd.json dong/dong.mpq/data/global/ui/layouts
 weapon_swap.lowend.sprite dong/dong.mpq/data/hd/global/ui/panel/Inventory
 weapon_swap.sprite dong/dong.mpq/data/hd/global/ui/panel/Inventory
+
+符文掉落光效
+ber_rune.json dong/dong.mpq/data/hd/items/misc/rune/ber_rune.json
+...
